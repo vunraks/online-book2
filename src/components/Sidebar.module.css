@@ -1,0 +1,13 @@
+.sidebarBtn {
+  font-weight: 500;
+  text-align: left;
+  background-color: green;
+}
+.sidebar {
+  border-right: 1px solid #ddd;
+  background: linear-gradient(#e66465, #9198e5);
+  border-radius: 15px;
+  margin-left: 10px;
+  height: 680px;
+  margin-top: 5px;
+}
